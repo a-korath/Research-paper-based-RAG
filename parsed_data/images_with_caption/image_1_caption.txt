@@ -1,0 +1,1 @@
+Output Probabilities Add & Norm Feed Forward Add & Norm Multi-Head Attention a, Add & Norm Add & Norm Feed Forward Nx | Cag Norm) Add & Norm Masked Multi-Head Multi-Head Attention Attention Se a, Lt Positional Positional Encoding @ © OY Encoding Input Output Embedding Embedding Inputs Outputs (shifted right)

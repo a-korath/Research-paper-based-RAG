@@ -1,0 +1,39 @@
+# Core dependencies
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-community>=0.0.20
+
+# PDF processing
+unstructured[pdf]>=0.12.0
+pdf2image>=3.1.0
+pytesseract>=0.3.10
+
+# AI/LLM providers
+langchain-groq>=0.0.1
+langchain-openai>=0.1.0
+openai>=1.0.0
+
+# Vector database
+chromadb>=0.4.0
+sentence-transformers>=2.2.0
+
+# Image processing
+Pillow>=10.0.0
+opencv-python>=4.8.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Machine learning
+torch>=2.0.0
+transformers>=4.30.0
+
+# Utilities
+python-dotenv>=1.0.0
+pathlib2>=2.3.7
+tqdm>=4.65.0
+
+# Development
+jupyter>=1.0.0
+ipython>=8.0.0
